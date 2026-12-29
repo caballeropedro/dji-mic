@@ -15,13 +15,13 @@ if current_dir not in sys.path:
     sys.path.insert(0, current_dir)
 
 import audio
-from device import (
+from .device import (
     DjiMicDevice,
     DjiMicException,
     DjiMicNotFoundError,
     DjiMicPermissionError,
 )
-from protocol import SETTINGS_SPEC, DeviceStatus
+from .protocol import SETTINGS_SPEC, DeviceStatus
 
 # ANSI color codes for terminal display
 C_RESET = "\033[0m"

@@ -13,7 +13,7 @@ import sys
 import time
 from typing import Callable, List, Optional, Tuple
 
-from protocol import (
+from .protocol import (
     DeviceStatus,
     build_command_packet,
     decode_frame,
