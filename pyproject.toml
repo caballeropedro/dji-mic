@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dji-mic"
+version = "0.1"
+authors = [
+  {name = "Pedro Antonio Cabllero Madera", email = "me@anthonwood.com"}
+]
+readme = "README.md"
+[project.scripts]
+dji-mic = "djimic:main"
